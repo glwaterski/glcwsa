@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  // Served from the custom domain glwaterski.org (CNAME is added by the deploy script).
+  // Served from the custom domain www.glwaterski.com (CNAME is added by the deploy script).
   base: '/',
   plugins: [
     react(),

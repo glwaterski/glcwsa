@@ -1,12 +1,14 @@
 import { useState } from "react";
 import Home from "./Home";
 import TeamInfo from "./TeamInfo";
+import NewsAwards from "./NewsAwards";
 import Resources from "./Resources";
 import AboutUs from "./AboutUs";
 
 const tabComponents = {
   Home,
   "Team Info": TeamInfo,
+  "News & Awards": NewsAwards,
   Resources,
   "About Us": AboutUs,
 };
@@ -17,6 +19,7 @@ function App() {
   const tabs = [
     "Home",
     "Team Info",
+    "News & Awards",
     "Resources",
     "About Us",
   ];
